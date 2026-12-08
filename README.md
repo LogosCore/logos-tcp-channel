@@ -141,6 +141,7 @@ Environment only (a `.env` file fills in what the environment does not set):
 | `LOG_FORMAT` | `json` | `json` or `text`, on stderr |
 | `RABBITMQ_HOST`, `RABBITMQ_PORT`, `RABBITMQ_USER`, `RABBITMQ_VHOST` | `localhost`, `5672`, `logos`, `/` | core's RabbitMQ (logos-core's dev stack, from the host) |
 | `RABBITMQ_PASSWORD` | none: required | its password, logos-core's `RABBITMQ_DEFAULT_PASS` |
+| `RABBITMQ_TLS` | `false` | `true`: AMQP over TLS (port 5671 by default) to core's front from another host, trusting its certificate as `LOGOS_CORE_*` say |
 
 ## Management
 
