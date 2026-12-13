@@ -7,7 +7,7 @@ require (
 	github.com/joho/godotenv v1.5.1
 	github.com/logoscore/logos-golang-channel-core/v3 v3.12.3
 	github.com/logoscore/logos-golang-module-core v0.5.3
-	github.com/logoscore/logos-golang-protocol v0.81.2
+	github.com/logoscore/logos-golang-protocol v0.86.0
 	golang.org/x/net v0.47.0
 )
 
